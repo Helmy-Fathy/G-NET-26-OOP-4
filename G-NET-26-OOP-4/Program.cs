@@ -1,4 +1,6 @@
-﻿using System.Numerics;
+﻿using G_NET_26_OOP_2;
+using G_NET_26_OOP_3;
+using System.Numerics;
 
 namespace G_NET_26_OOP_4
 {
@@ -26,6 +28,25 @@ namespace G_NET_26_OOP_4
 
             #region Part 02 : Practical (Extending the Movie Ticket Booking System)
 
+            Cinema cinema = new Cinema("Star Cinema", "IMAX Pro X");
+            cinema.OpenCinema();
+
+            StandardTicket std = new StandardTicket("Inception", 150m, "A-5");
+            VIPTicket vip = new VIPTicket("Avengers", 200m, true);
+            IMAXTicket imax = new IMAXTicket("Dune", 180m, false);
+
+            Console.WriteLine("\n========== SetPrice Test ==========");
+            std.SetPrice(150m);               
+            std.SetPrice(100m, 1.5m);       
+
+            cinema.AddTicket(std);
+            cinema.AddTicket(vip);
+            cinema.AddTicket(imax);
+            cinema.PrintAllTickets();
+
+            BookingHelper.ProcessTicket(vip);
+
+            cinema.CloseCinema();
             #endregion
         }
     }
