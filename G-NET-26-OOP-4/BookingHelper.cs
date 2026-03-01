@@ -1,4 +1,5 @@
-﻿using System;
+﻿using G_NET_26_OOP_1;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -24,6 +25,12 @@ namespace G_NET_26_OOP_2
         {
             _referenceCounter++;
             return $"BK-{_referenceCounter}";
+        }
+
+        public static void ProcessTicket(Ticket t)
+        {
+            Console.WriteLine("\n========== Process Single Ticket ==========");
+            t.PrintTicket();   
         }
     }
 }
