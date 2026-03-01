@@ -33,6 +33,12 @@ namespace G_NET_26_OOP_3
             Is3D = is3D;
         }
 
+        public override void PrintTicket()
+        {
+            base.PrintTicket();
+            Console.WriteLine($"   IMAX 3D: {(Is3D ? "Yes" : "No")}");
+        }
+
         public override string ToString()
         {
             return base.ToString() + $" | IMAX 3D: {(Is3D ? "Yes" : "No")}";

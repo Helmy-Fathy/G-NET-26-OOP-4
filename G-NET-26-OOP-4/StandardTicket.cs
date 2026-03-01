@@ -16,6 +16,12 @@ namespace G_NET_26_OOP_3
             SeatNumber = seatNumber;
         }
 
+        public override void PrintTicket()
+        {
+            base.PrintTicket();
+            Console.WriteLine($"   Seat: {SeatNumber}");
+        }
+
         public override string ToString()
         {
             return base.ToString() + $" | Seat: {SeatNumber}";
