@@ -23,6 +23,10 @@ namespace G_NET_26_OOP_4
             //     - override : (I am replacing the parent's version), Placed in the child class to provide a new implementation.
             #endregion
             #endregion
+
+            #region Part 02 : Practical (Extending the Movie Ticket Booking System)
+
+            #endregion
         }
     }
 }
