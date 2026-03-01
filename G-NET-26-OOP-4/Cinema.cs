@@ -44,7 +44,7 @@ namespace G_NET_26_OOP_3
             {
                 if (_tickets[i] != null)
                 {
-                    Console.WriteLine(_tickets[i].ToString());
+                    _tickets[i].PrintTicket();
                     anyTicket = true;
                 }
             }
